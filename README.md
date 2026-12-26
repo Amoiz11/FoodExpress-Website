@@ -74,15 +74,6 @@ uvicorn main:app --reload --port 8000
 
 ---
 
-## 👥 Team
-
-A project by **Team A-Z**:
-- **Zohaib Rashid** — Group Leader
-- **Syed Affan** — Member
-- **Abdul Moiz** — Member (Project Idea)
-
----
-
 <p align="center">
   <em>© 2025 FoodExpress — First University Web Project</em>
 </p>

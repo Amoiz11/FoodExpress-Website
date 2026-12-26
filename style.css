@@ -482,7 +482,7 @@ body {
 }
 
 .about-content-section {
-    padding: 5rem 2rem;
+    padding: 4rem 2rem;
     background: #f8f9fa;
 }
 
@@ -516,7 +516,7 @@ body {
 }
 
 .stats-section {
-    margin-bottom: 4rem;
+    margin-bottom: 3rem;
 }
 
 .stats-section h2 {
@@ -564,7 +564,7 @@ body {
     background: white;
     padding: 3rem;
     border-radius: 20px;
-    margin-bottom: 4rem;
+    margin-bottom: 0;
     box-shadow: 0 10px 30px rgba(139, 0, 0, 0.15);
 }
 
@@ -589,7 +589,7 @@ body {
 .mission-points {
     list-style: none;
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
     gap: 1rem;
     margin-top: 2rem;
 }
@@ -1083,6 +1083,10 @@ body {
     text-align: center;
     padding: 2rem 1rem;
     margin-top: 3rem;
+}
+
+.about-content-section + .footer {
+    margin-top: 0;
 }
 
 .footer-content {

@@ -16,7 +16,7 @@
 
 > **FoodExpress** is a multi-page online food ordering website featuring an interactive menu, shopping cart, checkout flow, order receipt modal, and persistent order notification history.
 
-> 🎓 **First University Project:** This was my **first university project**, where I applied **HTML, CSS, and JavaScript** in a practical, real-world web development setting — built collaboratively with **Team A-Z**.
+> 🎓 **First University Project:** This was my **first university project**, where I applied **HTML, CSS, and JavaScript** in a practical, real-world web development setting.
 
 ---
 
@@ -26,7 +26,7 @@
 - **🍔 Interactive Menu (`menu.html`):** Browse food items across categories (**Burgers**, **Broast**, **Rolls**, and **Drinks**) with category filtering and item cards.
 - **🛒 Shopping Cart & Checkout:** Add/remove items, view real-time totals, enter customer delivery details via modal form, and generate a formatted **order receipt**.
 - **🔔 Order Notifications (`notif.html`):** Order status updates persisted locally in the browser using `localStorage`.
-- **ℹ️ About & Contact (`about.html`, `contact.html`):** Brand story, team section, contact details, FAQ section, and message submission form.
+- **ℹ️ About & Contact (`about.html`, `contact.html`):** Brand story, contact details, FAQ section, and message submission form.
 - **⚡ Optional Backend Prototype (`main.py`):** Includes a lightweight FastAPI server with sample REST endpoints (`/api/menu`, `/api/orders`, `/api/notifications`, `/api/register`, `/api/login`, `/api/health`) and static file serving.
 
 ---
@@ -45,7 +45,7 @@
 FoodExpress-Website/
 ├── index.html                  # Home page
 ├── menu.html                   # Interactive food menu, cart & receipt modals
-├── about.html                  # About page & team credits
+├── about.html                  # About page
 ├── contact.html                # Contact form & FAQ page
 ├── notif.html                  # Notifications page
 ├── api_test.html               # API test helper page

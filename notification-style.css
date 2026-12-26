@@ -368,13 +368,6 @@
             font-size: 0.9rem;
         }
 
-        .team-credit {
-            color: #FFD700;
-            font-weight: bold;
-            font-size: 1rem;
-            margin-top: 0.5rem;
-        }
-
         /* Responsive Design */
         @media (max-width: 768px) {
             .nav-menu {
